@@ -11,8 +11,8 @@
   "dependencies": {
     "bootstrap": "^5.3.8",
     "dotenv": "^17.3.1",
-    "nodemailer": "^9.0.3",
     "notyf": "^3.10.0",
+    "resend": "^6.44.0",
     "vue": "^3.5.28",
     "vue-router": "^5.0.2"
   },
